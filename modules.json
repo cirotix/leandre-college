@@ -379,6 +379,41 @@
         "forme impersonnelle",
         "forme exclamative"
       ]
+    },
+    {
+      "matiere": "sciences",
+      "chemin": "sciences/air-qui-nous-entoure/",
+      "titre": "L'air qui nous entoure",
+      "chapitre": "Physique-chimie · Chapitre 2",
+      "resume": "L'expérience de Lavoisier, diazote et dioxygène, l'effet de serre et le réchauffement climatique, la pollution de l'air et la santé.",
+      "ajoute": "2026-12-03",
+      "motsCles": [
+        "physique-chimie",
+        "air",
+        "composition de l'air",
+        "Lavoisier",
+        "mercure",
+        "oxyde de mercure",
+        "diazote",
+        "dioxygène",
+        "azote",
+        "effet de serre",
+        "gaz à effet de serre",
+        "dioxyde de carbone",
+        "méthane",
+        "halocarbures",
+        "vapeur d'eau",
+        "réchauffement climatique",
+        "anthropique",
+        "pollution",
+        "polluants",
+        "dioxyde d'azote",
+        "dioxyde de soufre",
+        "ozone",
+        "particules fines",
+        "OMS",
+        "santé"
+      ]
     }
   ]
 }
