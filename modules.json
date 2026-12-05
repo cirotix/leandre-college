@@ -414,6 +414,32 @@
         "OMS",
         "santé"
       ]
+    },
+    {
+      "matiere": "histoire-geo",
+      "chemin": "histoire-geo/grand-commerce/",
+      "titre": "Le Grand commerce au XVIIIe siècle",
+      "chapitre": "Histoire · Thème 1 · Séquence 1",
+      "resume": "Ports atlantiques, négociants et armateurs, commerce en droiture, commerce triangulaire et traite négrière.",
+      "ajoute": "2026-12-05",
+      "motsCles": [
+        "histoire",
+        "XVIIIe siècle",
+        "Grand commerce",
+        "bourgeoisie marchande",
+        "traite négrière",
+        "commerce triangulaire",
+        "commerce en droiture",
+        "esclaves",
+        "Bordeaux",
+        "Nantes",
+        "Liverpool",
+        "Bonnaffé",
+        "armateur",
+        "négociant",
+        "Olaudah Equiano",
+        "colonies"
+      ]
     }
   ]
 }
