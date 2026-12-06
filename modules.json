@@ -440,6 +440,26 @@
         "Olaudah Equiano",
         "colonies"
       ]
+    },
+    {
+      "matiere": "francais",
+      "chemin": "francais/accord-sujet-verbe/",
+      "titre": "L'accord du verbe avec le sujet",
+      "chapitre": "Grammaire",
+      "resume": "Les règles d'accord du cahier et une vraie dictée à l'oral.",
+      "ajoute": "2026-12-06",
+      "motsCles": [
+        "accord",
+        "sujet",
+        "verbe",
+        "dictée",
+        "nom collectif",
+        "pronom indéfini",
+        "sujet inversé",
+        "antécédent",
+        "qui",
+        "orthographe"
+      ]
     }
   ]
 }
