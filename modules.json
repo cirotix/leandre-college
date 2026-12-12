@@ -511,6 +511,25 @@
         "troisième personne",
         "focalisation"
       ]
+    },
+    {
+      "matiere": "maths",
+      "chemin": "maths/calcul-litteral/",
+      "titre": "Le calcul littéral",
+      "chapitre": "N3 · Calcul littéral (1/2)",
+      "resume": "Expressions littérales, programmes de calcul, remplacer une lettre, tester une égalité, réduire.",
+      "ajoute": "2026-12-12",
+      "motsCles": [
+        "calcul littéral",
+        "expression littérale",
+        "programme de calcul",
+        "brevet",
+        "remplacer une lettre",
+        "tester une égalité",
+        "réduire",
+        "même famille",
+        "x²"
+      ]
     }
   ]
 }
