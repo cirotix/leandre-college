@@ -492,6 +492,25 @@
         "placenta",
         "accouchement"
       ]
+    },
+    {
+      "matiere": "francais",
+      "chemin": "francais/narrateur-points-de-vue/",
+      "titre": "Le narrateur et les points de vue",
+      "chapitre": "Le récit",
+      "resume": "Le récit et le narrateur, la 1re et la 3e personne, les points de vue omniscient, interne et externe.",
+      "ajoute": "2026-12-12",
+      "motsCles": [
+        "narrateur",
+        "récit",
+        "point de vue",
+        "omniscient",
+        "interne",
+        "externe",
+        "première personne",
+        "troisième personne",
+        "focalisation"
+      ]
     }
   ]
 }
