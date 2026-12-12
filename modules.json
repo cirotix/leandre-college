@@ -460,6 +460,38 @@
         "qui",
         "orthographe"
       ]
+    },
+    {
+      "matiere": "sciences",
+      "chemin": "sciences/sexualite-reproduction/",
+      "titre": "Sexualité et reproduction",
+      "chapitre": "SVT · Chapitre 2",
+      "resume": "La puberté et les hormones, les appareils reproducteurs, le cycle menstruel, de la fécondation à la naissance.",
+      "ajoute": "2026-12-12",
+      "motsCles": [
+        "SVT",
+        "puberté",
+        "hormones",
+        "testostérone",
+        "œstrogènes",
+        "caractères sexuels",
+        "appareil reproducteur",
+        "testicule",
+        "spermatozoïde",
+        "sperme",
+        "ovaire",
+        "ovule",
+        "utérus",
+        "endomètre",
+        "cycle menstruel",
+        "ovulation",
+        "règles",
+        "fécondation",
+        "embryon",
+        "fœtus",
+        "placenta",
+        "accouchement"
+      ]
     }
   ]
 }
