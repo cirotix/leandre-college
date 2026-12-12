@@ -17,7 +17,7 @@ MATIERES = {  # libellé lu dans le cahier → identifiant du site
     "francais": "francais", "anglais": "anglais", "espagnol": "espagnol", "allemand": "allemand",
     "maths": "maths", "mathematiques": "maths", "technologie": "technologie", "latin": "latin",
 }
-NOMS = {"sciences": "Sciences", "physique-chimie": "Physique-chimie", "histoire-geo": "Histoire-géo", "francais": "Français",
+NOMS = {"sciences": "SVT", "physique-chimie": "Physique-chimie", "histoire-geo": "Histoire-géo", "francais": "Français",
         "anglais": "Anglais", "espagnol": "Espagnol", "allemand": "Allemand", "maths": "Maths", "technologie": "Technologie", "latin": "Latin"}
 
 

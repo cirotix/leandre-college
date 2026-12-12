@@ -42,6 +42,9 @@ schémas SVG, exercices de calcul, listes à saisir).
    `chapitre` et `motsCles` (liste, pour la recherche) facultatifs. « Nouveau ! » s'affiche 14 jours, tant que le
    module n'a pas été ouvert sur l'appareil.
    Nouvelle matière : l'ajouter dans `matieres` (`id`, `nom`, `couleur` parmi hl-1, hl-2, hl-3).
+   SVT = matière `sciences` (dossier `sciences/`) ; physique-chimie = matière `physique-chimie` (dossier `physique-chimie/`).
+   Un module publié avant une séparation de matières garde son dossier : la matière le déclare dans `anciensDossiers`
+   (ex. `sciences/air-qui-nous-entoure/`, rangé en physique-chimie).
 4. `python3 tools/check.py` puis `python3 tools/test_module.py <chemin> --shots /tmp/shots` (regarder les captures), commit, push.
 
 Vidéo (facultative, sur demande de Damien) : un film animé de ~5 min, sans voix off, fabriqué avec `tools/film/` :

@@ -10,6 +10,8 @@ errors = []
 
 data = json.loads((ROOT / "modules.json").read_text(encoding="utf8"))
 matieres = {m["id"] for m in data["matieres"]}
+# dossiers admis par matière : le sien, plus ceux d'avant une séparation (ex. physique-chimie publiée dans sciences/)
+dossiers = {m["id"]: [m["id"], *m.get("anciensDossiers", [])] for m in data["matieres"]}
 keys = {}
 
 for m in data["modules"]:
@@ -24,7 +26,7 @@ for m in data["modules"]:
     if not re.fullmatch(r"[a-z0-9-]+/[a-z0-9-]+/", where):
         errors.append(f"{where} : le chemin doit être <matiere>/<module>/ (minuscules, tirets)")
         continue
-    if not where.startswith(m.get("matiere", "") + "/"):
+    if not any(where.startswith(x + "/") for x in dossiers.get(m.get("matiere"), [m.get("matiere", "")])):
         errors.append(f"{where} : le dossier ne correspond pas à la matière")
     page, js = ROOT / where / "index.html", ROOT / where / "module.js"
     if not page.exists() or page.read_text(encoding="utf8") != TEMPLATE:

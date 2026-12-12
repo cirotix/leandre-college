@@ -22,8 +22,16 @@
     },
     {
       "id": "sciences",
-      "nom": "Sciences",
+      "nom": "SVT",
       "couleur": "hl-1"
+    },
+    {
+      "id": "physique-chimie",
+      "nom": "Physique-chimie",
+      "couleur": "hl-3",
+      "anciensDossiers": [
+        "sciences"
+      ]
     },
     {
       "id": "espagnol",
@@ -381,7 +389,7 @@
       ]
     },
     {
-      "matiere": "sciences",
+      "matiere": "physique-chimie",
       "chemin": "sciences/air-qui-nous-entoure/",
       "titre": "L'air qui nous entoure",
       "chapitre": "Physique-chimie · Chapitre 2",
